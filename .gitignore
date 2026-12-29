@@ -1,0 +1,6 @@
+venv/
+instance/
+data.db
+__pycache__/
+.idea/
+.DS_Store
